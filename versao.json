@@ -1,12 +1,13 @@
 {
- "v": "0.9.28",
+ "v": "0.9.29",
  "precisa": 34,
- "bytes": 537046,
- "sha": "89ed35f786e1fefe89949e77df6095a09871d5034063adad832670f25b90ca31",
- "arq": "sal-e-osso-0.9.28.zip",
+ "bytes": 553716,
+ "sha": "e086f5c1f05f3a302771540b3e4664283b2b343cf896baa34c16f2b0ec117dbd",
+ "arq": "sal-e-osso-0.9.29.zip",
  "novo": [
-  "Reset de gemas: 1 vez grátis para cada personagem, na tela de Gemas",
-  "Depois da primeira vez, o reset custa ouro e fica mais caro até a fenda 50"
+  "Refúgio 3 vezes maior: mercado, cais, Praça dos Nomes, campo de treino e cemitério",
+  "Os 3 primeiros do ranking agora têm estátua",
+  "Boneco de treino que mostra seu dano por segundo"
  ],
- "ass": "pPOvZd3bQ0aREDzAg5vDfONgC62Gcl78EkaKpIq8nWTVZtgk+JfgBHWNQk96DiTbVSQx+Dv95ipBIQJJgX0s/VU9yysj8eD+TFKBIF2z+ibpwaK5QGG+zbqL9AQ3ErGUXY5xbl10sm8px5NbMHYxLMdpdqnmHOZ5YflOtKEGRrPJh/TUfGgW7ZaovMmUWut5VcuwJ2NMDYrnC4yu96Wxt+aKbQlAPwZaCGpDoGZByqUx9sLUUQyfjp46ywNIOUEcEB4WqKoi1MxVt87T9+PXRaW9IZU3fcN6FnEqugLf3yID0ENo3fEKvm0Oe7+oCRVyhQG6YWkUiqW0rqxT3pueug=="
+ "ass": "Y33WlWvekfKj4dBa+SWHWCR4G3wmvsZwHbN2Gkqm5E+locqBbu45ZlDP9jplz7y/g+oq6ya/pC6ly3TDEwCvR1etJUHhDGMBVQ4mvE4edJlv1pJPqUtRhF/7Y/PzB9aH/YZVF8oLQHUa/gCiFn0nff70a/o7pLMwoIyUCH0iTjWUqiV7xNzDi0jmBVuH9OXVjou/xnw2H8XcDrla1Ria5iX6dVpXGaVqq0Jtchl31E78CBSByklz7oh4DYoZ3wn8bWsm2QZQVkfeJTiF6Y3GeXuKGujL8uTD8z1n6XPYiQxqa4xM98Wbh9cYTa0rDft7TqI9jaD5bb15/nj10zGb6w=="
 }
