@@ -1,13 +1,13 @@
 {
- "v": "0.9.29",
+ "v": "0.9.30",
  "precisa": 34,
- "bytes": 553716,
- "sha": "e086f5c1f05f3a302771540b3e4664283b2b343cf896baa34c16f2b0ec117dbd",
- "arq": "sal-e-osso-0.9.29.zip",
+ "bytes": 557836,
+ "sha": "44777d81d1944116a8327b72d7a8aa3e3fe203676eb7711e3e3ec0c73dc01ffd",
+ "arq": "sal-e-osso-0.9.30.zip",
  "novo": [
-  "Refúgio 3 vezes maior: mercado, cais, Praça dos Nomes, campo de treino e cemitério",
-  "Os 3 primeiros do ranking agora têm estátua",
-  "Boneco de treino que mostra seu dano por segundo"
+  "Colosso de Sal com 4 golpes novos",
+  "Alga Elétrica mais perigosa: descarga, raios do céu e choque final",
+  "Para jogar em dupla, os dois precisam atualizar"
  ],
- "ass": "Y33WlWvekfKj4dBa+SWHWCR4G3wmvsZwHbN2Gkqm5E+locqBbu45ZlDP9jplz7y/g+oq6ya/pC6ly3TDEwCvR1etJUHhDGMBVQ4mvE4edJlv1pJPqUtRhF/7Y/PzB9aH/YZVF8oLQHUa/gCiFn0nff70a/o7pLMwoIyUCH0iTjWUqiV7xNzDi0jmBVuH9OXVjou/xnw2H8XcDrla1Ria5iX6dVpXGaVqq0Jtchl31E78CBSByklz7oh4DYoZ3wn8bWsm2QZQVkfeJTiF6Y3GeXuKGujL8uTD8z1n6XPYiQxqa4xM98Wbh9cYTa0rDft7TqI9jaD5bb15/nj10zGb6w=="
+ "ass": "Kb50TP+7IzsSb49r+2FcO1g7Pi5EXJgXVWocXeJhrBqDQGPZ2VOIG/iUW3DxLgzaa4FO/9yGLuqs0LiqtzJMnlLUqWgm69zYo2/29MzJ+UP4ZcnHCJH/ijBslLY+WUW8txCBldXBM8hj0NMoDCgoTDXcHJdKcM/tzeC+/MilumKlDeDzafAJS3WzdF2gOs56fTMgvseGH1t/NKO7uUfa7sDdaOpQDj13HARP2oTi+v0B0Q1PNyAj1TrBYqNQMx1lXK+waNqQNeHLpJvLrqKXXguaDLb1iKi7HebH2F5qPYFyCZc5gRHIsk0seFgu+1iV+7UNwCeG+i5GQNTcXv2SXw=="
 }
