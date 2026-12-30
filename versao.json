@@ -1,4 +1,14 @@
 {
- "v": "0.9.25",
- "novo": []
+ "v": "0.9.27",
+ "precisa": 34,
+ "bytes": 536166,
+ "sha": "e4e67dcf822523ed702d65a4505a6d7005e350f0efdf8d2c7d54a31cd2708727",
+ "arq": "sal-e-osso-0.9.27.zip",
+ "novo": [
+  "Monstros mais espertos: cercam, fecham sua frente e batem em sequência",
+  "Arqueiros andam de lado e miram onde você vai estar",
+  "Nas fendas fundas, alguns desviam dos tiros e os feridos chamam ajuda",
+  "Ferreiro mais difícil: a chance de cada reforço caiu pela metade"
+ ],
+ "ass": "TSq+79QdqCFcz1yFb/D9YrXM0lFKVsV2VTfcnN7npt8XAl2/EX3cGhOhZNfSOjpPsWTv0lr1Sdk3VEu/RXonxNNEG/c4iRaUbFHj5wLO3k1rRxIfPp4n6XReVpSWfMDKMQP8RAjzxpe2FHYt6BfdQRI4qnNGXZkGr9GTh7E6Cv4QAA4/yVxxJWr5IWaYJnqJjRhrWdCt7RJpoHz6mnM5nFhvfiChv6dF6QG5DVmLNWJNOr9Cksi0WpgTiqh0sQLa6F9o0n3+gvm/o329YqxivKvtUXBbcsCISkYhKwKFYhzHhoqGUufzbw3ENW7JVCM/pT4BZM9tbKTkLtSt7AyIyw=="
 }
