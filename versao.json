@@ -1,16 +1,16 @@
 {
- "v": "0.9.38",
+ "v": "0.9.39",
  "precisa": 34,
- "bytes": 654321,
- "sha": "2a21aa16fc3c9d5071f8866718b61f80dc31ff83927a11df59931c0ac31af27d",
- "arq": "sal-e-osso-0.9.38.zip",
+ "bytes": 661214,
+ "sha": "d96da33af60c13e074ca07061f703d6253013939d1807a5c92ebc7dd848a6a8c",
+ "arq": "sal-e-osso-0.9.39.zip",
  "novo": [
-  "Farol Velho refeito: 50 andares, e a subida começa sempre no 1º",
-  "A cada andar você escolhe 1 de 3 poderes, que se somam até você descer",
-  "Cinco partes com monstros próprios, mini-chefe a cada 5 andares e chefe a cada 10",
-  "Quatro chefes novos: Polvo do Farol, Noiva da Escada, Rei das Gaivotas e O Olho do Farol",
-  "Sequência de mortes, baú em todo andar e roleta do faroleiro depois de cada chefe",
-  "Morreu no farol: leva metade do bônus e não perde XP"
+  "Carrasco: Abalo Sísmico 30% mais forte e Plateia mais forte contra guardião e boss",
+  "Embalo, novo do Carrasco: depois da Arremetida ou do Salto, o próximo ataque causa 40% mais dano",
+  "Ouriço de Gelo com golpes novos: bola que quica nas paredes, chuva de espinhos e explosão de gelo",
+  "Bailarina de Cacos com golpes novos: três cortes seguidos, salto com vidro no chão e lâminas girando",
+  "O Coveiro-Mor sempre solta uma gema bruta de habilidade",
+  "Para jogar em dupla, os dois precisam atualizar"
  ],
- "ass": "YacXCO07wRrkZ5A32WEhhDGtBLpyKKDZwtoens6bNfWsBRmUgXwK3IgodyggIurds9Mo4ywDDQQmhFRHZ8pv8zx+Ni/Ky1ryRsuNP89ypd7ROctxyzLcWBl8o8PxIQFsmD16pF9phjNxImzWUASuNJfTqcHEed7TbQKfUl6YWm8JeXHz3z3jk4QZR+Jz/qbwUyqZztO4sp2vtThqkVXvsHBbu8+XXW7vad1AGKk+AkFzmy8kc6WwAvNSOU7tj8Ry/EIJTA7Oks4LbaDDjKu2dvCWXyjjOZ43FVQt1ziZ2Tw1c7F5Rp+JUxOObdQO6HrWxZqHkW0tLGqrlihx8Ge+2Q=="
+ "ass": "nX/DcBiF+HplUXstaBPXvazN6urmSKzM4/qHdXwO5SFYL175J2uKqcTNxK9jgplMhho9Kio8nRNhYyCG/Xr1/7g4cLeyraQPBttn2mTMBkvhjM+O83k7ggpSIzCA98S2qqWia+z71KmuxF2tRfsahbEuE/rqpS8ptRhyWNPIF+cLXFdIk57fJSklrVl+HXDwc9CGa988sFacDI6skahEMkiNGzovkKX/XPbj5DRAYwrIzUKyHZjIopg6BZSBdxVUCK2raPU0dNHpu84snv2ViLVwxtObbXgnQiodPLENMfpG25lt+XJ1erqLEI3U8ZNKUphenHpIb+pSpqsJYD9UEw=="
 }
