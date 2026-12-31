@@ -1,14 +1,13 @@
 {
- "v": "0.9.31",
+ "v": "0.9.32",
  "precisa": 34,
- "bytes": 567292,
- "sha": "bd531b905fa5fc03b9378b34bee1b479a7d862a59209b8c6a01927cc096a1bd4",
- "arq": "sal-e-osso-0.9.31.zip",
+ "bytes": 575088,
+ "sha": "28655286abcbae3aea83cfd1765af8c87513cc839a065b90a56eb37e983e224d",
+ "arq": "sal-e-osso-0.9.32.zip",
  "novo": [
-  "Rolamento novo para cada classe",
-  "Chefe da fenda 30 mais difícil, e golpes novos para Bispo, Rainha e Sem-Rosto",
-  "Rastros ao rolar: prêmio para quem apoia o jogo",
-  "Para jogar em dupla, os dois precisam atualizar"
+  "Chat da cidade: converse com quem está no Refúgio",
+  "Toque numa mensagem para chamar para grupo ou troca",
+  "Balões coloridos no chat: prêmio para quem apoia o jogo"
  ],
- "ass": "uAYp+AlU/O2d1K/vXLbx98Bn+EasfMeqDdqRKuW6/3pCn5KdByt0oEZMy6SPnyw48Sgj1/6hsrkkzjzVpjxk0xeJw5yQvuIX8SO9AWuHsnBQlJZ/YYvOQahV8wN6iC8OkbWQputZvnLi9VeJKmOGz7MkfR7ex0SmdYdEFhfS/DU7WEG+eE+rbCzNdLdS+WKNYRAZoVa0EWRdcW+qW1kGAEFPBOeLSdMsEi5JyAdb0I3t99sdcOQXaDrY0IMi6kyFzxHpJQ6kNjUJg9qYIVZoQWefZ1zFbpFa6J/HbP8c7c+uKYExhOnFtY5e/QEpOrebsqY70higTVIZQ4W6XVcusA=="
+ "ass": "AAFwaB/qO/tj/7mT2dpRPOe2Leit/p174Ai1+N390irXPnoMQmU4uVoPiXKAAJYt8jpKNZl04Z9Emo2fI1tMQtdWKGaMKS/P+8/xf8y2n+SC9cFbTwG+nXFSs4A2g+a6uKtddbqQGoeHIYBcMVts2NPXA1s9SZ3XmSKBEqSa8Tk2/k6GqdXJaRw4MS2poRXXV3jSD87IfWC8lhris1RmjhC5Wh1vs4iVtWqQZv5ru+0lKlcASOUFmS4I97Bw0cscaCvV6OoV0SC7iYTZIZbQhjYgDUO8m2WmWmcrHWTagsdvRc+AqDnVoIsmYvtPsZ787rWgjpDdE80RQ4RGLYc1mQ=="
 }
