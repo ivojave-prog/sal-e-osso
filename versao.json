@@ -1,16 +1,15 @@
 {
- "v": "0.9.39",
+ "v": "0.9.40",
  "precisa": 34,
- "bytes": 661214,
- "sha": "d96da33af60c13e074ca07061f703d6253013939d1807a5c92ebc7dd848a6a8c",
- "arq": "sal-e-osso-0.9.39.zip",
+ "bytes": 661684,
+ "sha": "375e4b10c2aa0d66bb3eb6622313a0f6679069fb42d42676774bb6bcf440215b",
+ "arq": "sal-e-osso-0.9.40.zip",
  "novo": [
-  "Carrasco: Abalo Sísmico 30% mais forte e Plateia mais forte contra guardião e boss",
-  "Embalo, novo do Carrasco: depois da Arremetida ou do Salto, o próximo ataque causa 40% mais dano",
-  "Ouriço de Gelo com golpes novos: bola que quica nas paredes, chuva de espinhos e explosão de gelo",
-  "Bailarina de Cacos com golpes novos: três cortes seguidos, salto com vidro no chão e lâminas girando",
-  "O Coveiro-Mor sempre solta uma gema bruta de habilidade",
-  "Para jogar em dupla, os dois precisam atualizar"
+  "Farol Velho: os poderes ficaram mais fracos e mais parelhos entre si",
+  "Farol Velho: não cai mais orbe nem gema, e caem menos itens e ouro",
+  "Vaga-lumes agora voam nos inimigos e a luz do farol marca quem ela toca",
+  "Fôlego, poder novo: aparece quando os outros acabam",
+  "Chefes do farol com um pouco menos de vida para acompanhar os poderes"
  ],
- "ass": "nX/DcBiF+HplUXstaBPXvazN6urmSKzM4/qHdXwO5SFYL175J2uKqcTNxK9jgplMhho9Kio8nRNhYyCG/Xr1/7g4cLeyraQPBttn2mTMBkvhjM+O83k7ggpSIzCA98S2qqWia+z71KmuxF2tRfsahbEuE/rqpS8ptRhyWNPIF+cLXFdIk57fJSklrVl+HXDwc9CGa988sFacDI6skahEMkiNGzovkKX/XPbj5DRAYwrIzUKyHZjIopg6BZSBdxVUCK2raPU0dNHpu84snv2ViLVwxtObbXgnQiodPLENMfpG25lt+XJ1erqLEI3U8ZNKUphenHpIb+pSpqsJYD9UEw=="
+ "ass": "ZzPVhbfxKSqUfF8HBOK/uP6qqhRKRuN67KyO7EuKf9OuxU5/w6PesqCjMDy7MgJYTs7ypSjX1l0iIu59psP3wbrNNsSfSiiU5JV60YUzZ2J0Xwy15wvHj6LDdQwZ6EG8CisQSJ0/xcaFuEiGyc3upcAc+Z0R+JSGKSX+5BKhbcKou9NZHHqzdQCNIFRFb/BNENywtsjMx6XQynevMhtdGrfv3Nta3nGDviOVsv/j/KfeCeo+wSD0Gb+I2Oqn24DXjoPO4l/rPB4+delpGD93V4Bei47lMb+bU99K0umClGy10ABFck1ZEvaYoas6seNyb1uHagmghKkH7sTfaMRqPg=="
 }
