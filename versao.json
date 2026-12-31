@@ -1,14 +1,16 @@
 {
- "v": "0.9.37",
+ "v": "0.9.38",
  "precisa": 34,
- "bytes": 628499,
- "sha": "596e92f133ddd01811c6a99dc58201f0a6f502e6a358abdd3760da178334b8bf",
- "arq": "sal-e-osso-0.9.37.zip",
+ "bytes": 654321,
+ "sha": "2a21aa16fc3c9d5071f8866718b61f80dc31ff83927a11df59931c0ac31af27d",
+ "arq": "sal-e-osso-0.9.38.zip",
  "novo": [
-  "Espelho Faminto com golpes novos: seu reflexo ataca você, cacos que ricocheteiam e vidro que devolve os golpes",
-  "Inchado com golpes novos: vômito de ácido, cai de barriga e corre para estourar em você",
-  "Os golpes novos só aparecem nas fendas",
-  "Para jogar em dupla, os dois precisam atualizar"
+  "Farol Velho refeito: 50 andares, e a subida começa sempre no 1º",
+  "A cada andar você escolhe 1 de 3 poderes, que se somam até você descer",
+  "Cinco partes com monstros próprios, mini-chefe a cada 5 andares e chefe a cada 10",
+  "Quatro chefes novos: Polvo do Farol, Noiva da Escada, Rei das Gaivotas e O Olho do Farol",
+  "Sequência de mortes, baú em todo andar e roleta do faroleiro depois de cada chefe",
+  "Morreu no farol: leva metade do bônus e não perde XP"
  ],
- "ass": "dx+LNf8xBJbQrB5jIcvJYVMz1nnugBert875SHfL1wGeCeXx+VXFS5w6R6iibyhPuqTDRNtbO+Fj7Vurq+KDfKWkq8m/PKVz4gwj1MHH9YAXLbQDbJl4a1s8CoecRzxPk3oJH9RK9ieR2nAgk+JzQW5VF4gIpbXC2pjBGBCmFybdIpWGq9FrSsXZSGSmaRTWMpOm4dxxix1SHDLlQo63p0e7fm+Nrz1d/aLdl9VmuMb7yTfUWQm79COfdPURW08qQKGoS5TcIolXiebVcylXUIBaCnNFZ/S+KV/M0uRug9ty+V+ZXW226BP+X+sSNYk4Yi7oyicGuQBQfXYlHdOe5w=="
+ "ass": "YacXCO07wRrkZ5A32WEhhDGtBLpyKKDZwtoens6bNfWsBRmUgXwK3IgodyggIurds9Mo4ywDDQQmhFRHZ8pv8zx+Ni/Ky1ryRsuNP89ypd7ROctxyzLcWBl8o8PxIQFsmD16pF9phjNxImzWUASuNJfTqcHEed7TbQKfUl6YWm8JeXHz3z3jk4QZR+Jz/qbwUyqZztO4sp2vtThqkVXvsHBbu8+XXW7vad1AGKk+AkFzmy8kc6WwAvNSOU7tj8Ry/EIJTA7Oks4LbaDDjKu2dvCWXyjjOZ43FVQt1ziZ2Tw1c7F5Rp+JUxOObdQO6HrWxZqHkW0tLGqrlihx8Ge+2Q=="
 }
