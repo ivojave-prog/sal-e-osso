@@ -1,15 +1,14 @@
 {
- "v": "0.9.34",
+ "v": "0.9.35",
  "precisa": 34,
- "bytes": 589716,
- "sha": "273d415efc5221d0cbeff18f5ef5d587f0e150fd67a3d9eb0327b9922a0e71a1",
- "arq": "sal-e-osso-0.9.34.zip",
+ "bytes": 608042,
+ "sha": "147f2aec348f5a4e5abc4d26d25cb9d6719e8617c1025bba54d164fd326f276d",
+ "arq": "sal-e-osso-0.9.35.zip",
  "novo": [
-  "18 itens únicos novos, cada um com um efeito só dele",
-  "Itens únicos caem com o dobro da chance",
-  "Colar da Ema: item inspirado no jogador EMA",
-  "Procurados aparecem com o dobro da chance",
-  "Para trocar os únicos novos, os dois precisam atualizar"
+  "8 monstros novos, só da fenda 31 em diante",
+  "Dois novos a cada 5 fendas: 31, 36, 41 e 46",
+  "Corrigido: monstros das fendas e Procurados com a animação trocada",
+  "Para jogar em dupla, os dois precisam atualizar"
  ],
- "ass": "a1E5YVDuHiyG3I+zkDE8yLmJBmmjYbBnMtMPDhfsED06vfMPQK9fUXak31P7Z9RzzQCflnd5iYlZaZHS/QpIcOh7grEAyKxHwY+SQqXOJs4H+iyevxQYxp6pPtPg0kUp4p12WzqQfL2QwpNOzFoYP7x2hKaCkbh2iM/KJH5r8y2Ur4SPNV/54rbwxrKCGcjZWWZqizuYWUKb1ZU6RjWZDNyuOvVFD/iT8MR+vOxoYjbDh74gInioVZd34q/ud62WrB2N2kusz4AiLgR8lGtEIFd1lI2PTZQMKP3XxUkcJu6uM1uEarreJALSTNphOyuG8+IjeUHs+0N2sANeqKDZUg=="
+ "ass": "GVMk5goKm4MHxP+QMGBpXS36TPm/3t39v0u3TdmuDoXh4t3SEiT4VFBkXTmeNg9CSZIxCaoo8cMtBEpt2G1nvn7ATiFKogI93rZGcXtjL1sZBRcdLyiO5jOmRCkWv2QxfdjH8k6RT6CVvS3Snw+DtSLrO12TM9pmNY72+8vsqtO4WBtkvBjflwDkzlCRoeY15hrgDQ/DidEIQTt1pAzLWkCV+DksBJMDefRGNJi6N/mBEvx9oRL59WOnRj2BQDtEknk2YuUWiXXL3pc7KsuENHtWhVkL+jYIxOdS9CZeda5JK/1wWEv8circTuvUoVqBOdgfu2RRcfwh47yLV7t1vA=="
 }
