@@ -1,13 +1,13 @@
 {
- "v": "0.9.32",
+ "v": "0.9.33",
  "precisa": 34,
- "bytes": 575088,
- "sha": "28655286abcbae3aea83cfd1765af8c87513cc839a065b90a56eb37e983e224d",
- "arq": "sal-e-osso-0.9.32.zip",
+ "bytes": 582076,
+ "sha": "3adfb0dbce423595ae2ea4b4174b1b763ad0173ba8b371d6dd499856f4578bc8",
+ "arq": "sal-e-osso-0.9.33.zip",
  "novo": [
-  "Chat da cidade: converse com quem está no Refúgio",
-  "Toque numa mensagem para chamar para grupo ou troca",
-  "Balões coloridos no chat: prêmio para quem apoia o jogo"
+  "Gemas mais claras: recarga, etiquetas e para que cada uma serve",
+  "Suportes mostram o resultado antes de você usar",
+  "Veja o que ganha antes de subir uma gema de nível"
  ],
- "ass": "AAFwaB/qO/tj/7mT2dpRPOe2Leit/p174Ai1+N390irXPnoMQmU4uVoPiXKAAJYt8jpKNZl04Z9Emo2fI1tMQtdWKGaMKS/P+8/xf8y2n+SC9cFbTwG+nXFSs4A2g+a6uKtddbqQGoeHIYBcMVts2NPXA1s9SZ3XmSKBEqSa8Tk2/k6GqdXJaRw4MS2poRXXV3jSD87IfWC8lhris1RmjhC5Wh1vs4iVtWqQZv5ru+0lKlcASOUFmS4I97Bw0cscaCvV6OoV0SC7iYTZIZbQhjYgDUO8m2WmWmcrHWTagsdvRc+AqDnVoIsmYvtPsZ787rWgjpDdE80RQ4RGLYc1mQ=="
+ "ass": "nAqWkAN3jsgF6rWuJC4/kIKjUw5FF9xfcvNpjkOGJBI5nIIJX5aPWisIs2/5DLjwprUiVg+H9p0i5lRsLesJlSaqR/pf80590u6xHqQaPoSDAUECLlZiS9t+uhPeNU4t+m+zfEUR54HJUmODEHGV3+FZWp8PDXM6exGjtJxFgBHCmZE3mwp52dpWdtIwAWJ1RtH1K7b0CHuKL88fzoPC01EwtoYmE9ZYXbSDUtFaIsDv1aIk2LmeunHHZuH7XjIfgPQD9cwWH912BdlzjJiXqL9FJ41FcCb6jtx9Szt3wYymblmCgtrDx8PLEOs/eQ5D1ceVVSXbLLPI/7/pJsos7Q=="
 }
