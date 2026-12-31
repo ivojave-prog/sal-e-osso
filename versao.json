@@ -1,14 +1,14 @@
 {
- "v": "0.9.36",
+ "v": "0.9.37",
  "precisa": 34,
- "bytes": 624774,
- "sha": "ab5503f7def8648cca04464dac3576dd770a4269b68170e3a34efaf2ec4769b9",
- "arq": "sal-e-osso-0.9.36.zip",
+ "bytes": 628499,
+ "sha": "596e92f133ddd01811c6a99dc58201f0a6f502e6a358abdd3760da178334b8bf",
+ "arq": "sal-e-osso-0.9.37.zip",
  "novo": [
-  "Área nova: Farol Velho. A porta é o farol da cidade",
-  "Um andar por vez: limpe, e escolha subir ou descer com o bônus de XP",
-  "5 monstros novos e a guardiã Mãe das Mariposas",
-  "XP um pouco melhor que na fenda, mas caem poucos itens"
+  "Espelho Faminto com golpes novos: seu reflexo ataca você, cacos que ricocheteiam e vidro que devolve os golpes",
+  "Inchado com golpes novos: vômito de ácido, cai de barriga e corre para estourar em você",
+  "Os golpes novos só aparecem nas fendas",
+  "Para jogar em dupla, os dois precisam atualizar"
  ],
- "ass": "NvU7KYZ3daXdoJZFtLonqUlY4Vxwo+Ntfuhv20CXhGJEsW5y4DbJs9a+olRgLrH4LEEFtkHd3LsOhREj065b0aYjahcSIGoXZmaMsaUno3AbzvyME/umOcKUp4ZYOJdJKMwTQX1j7hOtk1dFsY6W2znIGlDQVKhVJW2DNMlm309bVDN989gxvFVjiz4VH140RmFxQhHTBEhVa5gR7VziFzuPvgrYkwXGXj4mUCTgCgsXo8D/LwpV02zuVa4OTW4WcyglNF7uEVTrBjfhFhw7jCEaGkiApownK7XVW0qHmZPwXWyrBG1c8m/w9rsy0sWsO+C7mOj2Lhz/JF4LbGbP9A=="
+ "ass": "dx+LNf8xBJbQrB5jIcvJYVMz1nnugBert875SHfL1wGeCeXx+VXFS5w6R6iibyhPuqTDRNtbO+Fj7Vurq+KDfKWkq8m/PKVz4gwj1MHH9YAXLbQDbJl4a1s8CoecRzxPk3oJH9RK9ieR2nAgk+JzQW5VF4gIpbXC2pjBGBCmFybdIpWGq9FrSsXZSGSmaRTWMpOm4dxxix1SHDLlQo63p0e7fm+Nrz1d/aLdl9VmuMb7yTfUWQm79COfdPURW08qQKGoS5TcIolXiebVcylXUIBaCnNFZ/S+KV/M0uRug9ty+V+ZXW226BP+X+sSNYk4Yi7oyicGuQBQfXYlHdOe5w=="
 }
