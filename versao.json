@@ -1,14 +1,14 @@
 {
- "v": "0.9.35",
+ "v": "0.9.36",
  "precisa": 34,
- "bytes": 608042,
- "sha": "147f2aec348f5a4e5abc4d26d25cb9d6719e8617c1025bba54d164fd326f276d",
- "arq": "sal-e-osso-0.9.35.zip",
+ "bytes": 624774,
+ "sha": "ab5503f7def8648cca04464dac3576dd770a4269b68170e3a34efaf2ec4769b9",
+ "arq": "sal-e-osso-0.9.36.zip",
  "novo": [
-  "8 monstros novos, só da fenda 31 em diante",
-  "Dois novos a cada 5 fendas: 31, 36, 41 e 46",
-  "Corrigido: monstros das fendas e Procurados com a animação trocada",
-  "Para jogar em dupla, os dois precisam atualizar"
+  "Área nova: Farol Velho. A porta é o farol da cidade",
+  "Um andar por vez: limpe, e escolha subir ou descer com o bônus de XP",
+  "5 monstros novos e a guardiã Mãe das Mariposas",
+  "XP um pouco melhor que na fenda, mas caem poucos itens"
  ],
- "ass": "GVMk5goKm4MHxP+QMGBpXS36TPm/3t39v0u3TdmuDoXh4t3SEiT4VFBkXTmeNg9CSZIxCaoo8cMtBEpt2G1nvn7ATiFKogI93rZGcXtjL1sZBRcdLyiO5jOmRCkWv2QxfdjH8k6RT6CVvS3Snw+DtSLrO12TM9pmNY72+8vsqtO4WBtkvBjflwDkzlCRoeY15hrgDQ/DidEIQTt1pAzLWkCV+DksBJMDefRGNJi6N/mBEvx9oRL59WOnRj2BQDtEknk2YuUWiXXL3pc7KsuENHtWhVkL+jYIxOdS9CZeda5JK/1wWEv8circTuvUoVqBOdgfu2RRcfwh47yLV7t1vA=="
+ "ass": "NvU7KYZ3daXdoJZFtLonqUlY4Vxwo+Ntfuhv20CXhGJEsW5y4DbJs9a+olRgLrH4LEEFtkHd3LsOhREj065b0aYjahcSIGoXZmaMsaUno3AbzvyME/umOcKUp4ZYOJdJKMwTQX1j7hOtk1dFsY6W2znIGlDQVKhVJW2DNMlm309bVDN989gxvFVjiz4VH140RmFxQhHTBEhVa5gR7VziFzuPvgrYkwXGXj4mUCTgCgsXo8D/LwpV02zuVa4OTW4WcyglNF7uEVTrBjfhFhw7jCEaGkiApownK7XVW0qHmZPwXWyrBG1c8m/w9rsy0sWsO+C7mOj2Lhz/JF4LbGbP9A=="
 }
