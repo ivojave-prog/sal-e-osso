@@ -1,13 +1,15 @@
 {
- "v": "0.9.33",
+ "v": "0.9.34",
  "precisa": 34,
- "bytes": 582076,
- "sha": "3adfb0dbce423595ae2ea4b4174b1b763ad0173ba8b371d6dd499856f4578bc8",
- "arq": "sal-e-osso-0.9.33.zip",
+ "bytes": 589716,
+ "sha": "273d415efc5221d0cbeff18f5ef5d587f0e150fd67a3d9eb0327b9922a0e71a1",
+ "arq": "sal-e-osso-0.9.34.zip",
  "novo": [
-  "Gemas mais claras: recarga, etiquetas e para que cada uma serve",
-  "Suportes mostram o resultado antes de você usar",
-  "Veja o que ganha antes de subir uma gema de nível"
+  "18 itens únicos novos, cada um com um efeito só dele",
+  "Itens únicos caem com o dobro da chance",
+  "Colar da Ema: item inspirado no jogador EMA",
+  "Procurados aparecem com o dobro da chance",
+  "Para trocar os únicos novos, os dois precisam atualizar"
  ],
- "ass": "nAqWkAN3jsgF6rWuJC4/kIKjUw5FF9xfcvNpjkOGJBI5nIIJX5aPWisIs2/5DLjwprUiVg+H9p0i5lRsLesJlSaqR/pf80590u6xHqQaPoSDAUECLlZiS9t+uhPeNU4t+m+zfEUR54HJUmODEHGV3+FZWp8PDXM6exGjtJxFgBHCmZE3mwp52dpWdtIwAWJ1RtH1K7b0CHuKL88fzoPC01EwtoYmE9ZYXbSDUtFaIsDv1aIk2LmeunHHZuH7XjIfgPQD9cwWH912BdlzjJiXqL9FJ41FcCb6jtx9Szt3wYymblmCgtrDx8PLEOs/eQ5D1ceVVSXbLLPI/7/pJsos7Q=="
+ "ass": "a1E5YVDuHiyG3I+zkDE8yLmJBmmjYbBnMtMPDhfsED06vfMPQK9fUXak31P7Z9RzzQCflnd5iYlZaZHS/QpIcOh7grEAyKxHwY+SQqXOJs4H+iyevxQYxp6pPtPg0kUp4p12WzqQfL2QwpNOzFoYP7x2hKaCkbh2iM/KJH5r8y2Ur4SPNV/54rbwxrKCGcjZWWZqizuYWUKb1ZU6RjWZDNyuOvVFD/iT8MR+vOxoYjbDh74gInioVZd34q/ud62WrB2N2kusz4AiLgR8lGtEIFd1lI2PTZQMKP3XxUkcJu6uM1uEarreJALSTNphOyuG8+IjeUHs+0N2sANeqKDZUg=="
 }
