@@ -1,15 +1,13 @@
 {
- "v": "0.9.40",
+ "v": "0.9.41",
  "precisa": 34,
- "bytes": 661684,
- "sha": "375e4b10c2aa0d66bb3eb6622313a0f6679069fb42d42676774bb6bcf440215b",
- "arq": "sal-e-osso-0.9.40.zip",
+ "bytes": 663205,
+ "sha": "43da7361965e5bdd7ff424370ec107c1a20079739421212c2542f5269253f3b6",
+ "arq": "sal-e-osso-0.9.41.zip",
  "novo": [
-  "Farol Velho: os poderes ficaram mais fracos e mais parelhos entre si",
-  "Farol Velho: não cai mais orbe nem gema, e caem menos itens e ouro",
-  "Vaga-lumes agora voam nos inimigos e a luz do farol marca quem ela toca",
-  "Fôlego, poder novo: aparece quando os outros acabam",
-  "Chefes do farol com um pouco menos de vida para acompanhar os poderes"
+  "O jogo agora sempre pede para atualizar antes de jogar",
+  "Ranking, cidade, chat e dupla só para quem está na versão atual"
  ],
- "ass": "ZzPVhbfxKSqUfF8HBOK/uP6qqhRKRuN67KyO7EuKf9OuxU5/w6PesqCjMDy7MgJYTs7ypSjX1l0iIu59psP3wbrNNsSfSiiU5JV60YUzZ2J0Xwy15wvHj6LDdQwZ6EG8CisQSJ0/xcaFuEiGyc3upcAc+Z0R+JSGKSX+5BKhbcKou9NZHHqzdQCNIFRFb/BNENywtsjMx6XQynevMhtdGrfv3Nta3nGDviOVsv/j/KfeCeo+wSD0Gb+I2Oqn24DXjoPO4l/rPB4+delpGD93V4Bei47lMb+bU99K0umClGy10ABFck1ZEvaYoas6seNyb1uHagmghKkH7sTfaMRqPg=="
+ "min": "0.9.41",
+ "ass": "eAdRjFL5tjEc7hyp42Z0hg+MsBrIIkgOIvno4Z5Yhumwmn62pEXpmYh9fijLnkU4uNxlZ4HQ8WJFNXLePtgTcBXE/IxP5OB7SmvbXCpKkWoypp+rXtMhF8BDMPpAFIAuHZVHmtSojX/J0pTdY64y1zeByELjDGU0yP3GTS1BggMZ9sG+iKRD6ndrPYBRZo+deFZD7tYtwSw0BTMgpk/lcdE0ZjvtN75oKpW4g4SuyTAb79T6yQQ2aNTjlYGpgRpiWzFF1cDapTgzcP1ROBzuQfVhpLo1s/jYXpHdZNj+ReWE4i0XICAFx+7d87JjVHY82u7SmIca6Bh/xnt4LYypQA=="
 }
