@@ -1,12 +1,13 @@
 {
- "v": "0.9.48",
+ "v": "0.9.49",
  "precisa": 34,
- "bytes": 709650,
- "sha": "f314724e70767f55019f7e0c0b996889ddc3d5ee06cde3de12e37386bb56517c",
- "arq": "sal-e-osso-0.9.48.zip",
+ "bytes": 722859,
+ "sha": "f9f6d1792a2d819652fc3be2cbef48542216ef4dccc645e55f99380e91729265",
+ "arq": "sal-e-osso-0.9.49.zip",
  "novo": [
-  "O título agora aparece numa plaquinha embaixo do Nick"
+  "Mercado do Tião: venda e compre itens raros e únicos com os outros jogadores",
+  "Câmbio da Dona Zulmira: troque orbes repetidas por outra"
  ],
- "min": "0.9.48",
- "ass": "DSBOcXh89F5jvHpnK+VJYKOS2N5jnwMZSpd/QkU9HkLOrlRTnbfyeIKLLbmPcMos3xH1BnGAh1rafT49pjXnHeBCg6eTgKmZRExmOQUQa3MbbQUW9dUX1n00fP8Kro2086M0637nNmIfF3OV15TfJtTOh0yFVaKyxSeRmSF3egDLaYYf6NMOUzfCr+9h81DORcXIZqd5kiQqUUK7KFjlfkEiQgMmcumXjRnN6Jh6jEEMN33V3V5YF7Z3FWN8X8ESOLTkB9QJQ7TtYJk3pgrBJg8yorq/ggtSDdQbzoLk6l4db06CSDEKYbfzp+P49FzywVu10MsEkJGrNwdE28PL3g=="
+ "min": "0.9.49",
+ "ass": "Vd/HQGHFfo0k3p62yWCJ4HXOQFBHM5fr95Erx4oBVM6/DRC3uBEFYgvn6wSsNBJdKs6htkxnakI3PAjKeRWXrtYHmiHlllFzHeusUZSIA8MCb1n5mbDIJmzMep6qyfRfSD/nNVLgK2ikin1ZC9Ps+E5vSGyxaL1Jnj8Yye13hUD+H3mqiZC2Fx0D6pFoL/wk0VTYFAWBWmDOCy+beCaY/skeK62GjBRa9vffQdOqTQSlcb39yd5dRiCw0kPzkdldn9oGY0y75ya/jVTYt9LzT1dbazH2AwmrBYSbvZZQl2IQ/oVzwCFuy+ROtIol7hEnHINu+j59PXp9wx4nqUIYmw=="
 }
