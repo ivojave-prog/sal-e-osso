@@ -1,13 +1,14 @@
 {
- "v": "0.9.41",
+ "v": "0.9.42",
  "precisa": 34,
- "bytes": 663205,
- "sha": "43da7361965e5bdd7ff424370ec107c1a20079739421212c2542f5269253f3b6",
- "arq": "sal-e-osso-0.9.41.zip",
+ "bytes": 664612,
+ "sha": "6bacd006efdaf57a73edba16aed85facf131f550c148949992243a02c57a0b6f",
+ "arq": "sal-e-osso-0.9.42.zip",
  "novo": [
-  "O jogo agora sempre pede para atualizar antes de jogar",
-  "Ranking, cidade, chat e dupla só para quem está na versão atual"
+  "Na dupla, quem está mais de 3 fendas à frente luta com a força ajustada para a fenda do parceiro",
+  "Peça forte demais para a sua fenda fica com cadeado e libera quando você chegar lá",
+  "O que você achou jogando continua valendo normal"
  ],
- "min": "0.9.41",
- "ass": "eAdRjFL5tjEc7hyp42Z0hg+MsBrIIkgOIvno4Z5Yhumwmn62pEXpmYh9fijLnkU4uNxlZ4HQ8WJFNXLePtgTcBXE/IxP5OB7SmvbXCpKkWoypp+rXtMhF8BDMPpAFIAuHZVHmtSojX/J0pTdY64y1zeByELjDGU0yP3GTS1BggMZ9sG+iKRD6ndrPYBRZo+deFZD7tYtwSw0BTMgpk/lcdE0ZjvtN75oKpW4g4SuyTAb79T6yQQ2aNTjlYGpgRpiWzFF1cDapTgzcP1ROBzuQfVhpLo1s/jYXpHdZNj+ReWE4i0XICAFx+7d87JjVHY82u7SmIca6Bh/xnt4LYypQA=="
+ "min": "0.9.42",
+ "ass": "C8ubIcsl3lCgG6s9ZiKy5OuQKIpPXjGmS+CGCBGtx8+fPP1zGXdsAogqtu/GPxIrFN4oQWGQSVEFR3kgnb/+66kATOU/scUBXk+piIJpjgq3MneEbRhaklFL0qfuIblRKfCXTUh6sEY09VlDwGixzUTcGW0M/QIXFvyUP6PArVEL90+srScDnypkAvfX+Eup4SBk4RcHxfjmD5K3sntljoNE0m0oyGmp+N6a3P9lBc2gq0bGx2zlcYf2bY2CBBVcMCD593gzQIGX0i4aI1LN3ITAa4Z2QiEM0NoG3zt/jcwGrdDE06bQ23WwJ2m/DIKCzvl0JPvSmLH1SayN2gI5zQ=="
 }
