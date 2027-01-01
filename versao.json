@@ -1,14 +1,14 @@
 {
- "v": "0.9.43",
+ "v": "0.9.44",
  "precisa": 34,
- "bytes": 666707,
- "sha": "33d2d7b0a7d9b30f3361c147a0048c8db9908d5f3e39b77c713930805e2d247f",
- "arq": "sal-e-osso-0.9.43.zip",
+ "bytes": 705434,
+ "sha": "216cba070defd6414b53eedee8fe752399a258e5953afe933a45ff7757f0c07b",
+ "arq": "sal-e-osso-0.9.44.zip",
  "novo": [
-  "Cada orbe agora explica o que faz, com exemplo de antes e depois",
-  "Ao usar uma orbe, o jogo mostra o bônus que entrou",
-  "O Selo Negro mostra as chances de melhorar e de piorar"
+  "Skins completas de Ano Novo: Oni, Kitsune e Onmyoji",
+  "Elas mudam o corpo, a capa e a arma, e todos veem na cidade e na dupla",
+  "São prêmio de quem apoia o jogo: veja na aba Apoiar"
  ],
- "min": "0.9.43",
- "ass": "JleF3/eZG/Dxit1eMhOgRgtT49amH+OYs9zr1uY6XG7ifShuKicZqbOSjgtZKdxffrBjmFcVGwlvCsm6djVFg2GjWCM3Hw5vo+4M4fMpx6TvW3IvuFWxLEq65frx8j3t1yhHS4JCjE7br0kEc3iltMGMJsoqaJPsrtvT1NqwjrxoqdruKbKq1hAHGgyXXmdfX7MI/QT3mpe7vQ0kmWhvCmu+SKspvF69gw2at+PDMWURkUBcEoe3arYR5sFgnoXboboRUrSB7MTLoLzYUB+nfT1CfaEyj3/BSTLN4d7Khb59vdsV9u3FmkQZM8HbBDmwRSxOT0mt4Sr+llPBQrlwrw=="
+ "min": "0.9.44",
+ "ass": "aoCKvX+44c55tI+T+R7zoEgszwhG4OHsk7T4XamStK5HgFcl65N0S97h7blwpFKDHgY+EGYbQPSm/0OUcvfCKSHC/ej4cggPov/9fvhr+u1qd5+fRM3p6DyDIkfKIGsx11Qb43RJ788A3jJ/i8rWRH7a6dLtQ04tA/BzSEOvRJ9MHg+Udw9FR3NJnz1EDyQQCEhqLSK9uDNKHWwWM4wabV/ZcudqlwPzYxc4ScewL/x48mkfRH0s5GTMoSMMqxRSIFio6VGrxNfIjKdlrg8/oqBcQc8R7ohTSXjvxIfsQ54hrm0TL1DAxaE0dftuXrblWrS3BMkwZMrAEc0MtktFfw=="
 }
