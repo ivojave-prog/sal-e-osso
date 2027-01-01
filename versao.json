@@ -1,13 +1,13 @@
 {
- "v": "0.9.45",
+ "v": "0.9.46",
  "precisa": 34,
- "bytes": 705556,
- "sha": "e366d8cf7869a74adcda7b0647886fc2025bbfb8c6529affe0c423890e8e4175",
- "arq": "sal-e-osso-0.9.45.zip",
+ "bytes": 705563,
+ "sha": "090021ad8b54c51a0a8ae10dbe91d1660e5a19141a225702bedb451aedeb194c",
+ "arq": "sal-e-osso-0.9.46.zip",
  "novo": [
-  "Corrigido: o Ouriço de Gelo podia congelar o jogo quando rolava encostado na parede",
-  "Gema Faro ajustada: curva mais leve e 25% menos dano"
+  "Arco Voltaico ajustado: 25% menos dano e cada salto perde 20%",
+  "Fio de Luz ajustado: 33% menos dano"
  ],
- "min": "0.9.45",
- "ass": "lTA9cBB1ar/v0WE4kYlaVfSamG8Fa4+Gpi9eRoZB5kWRRlHJZgvt5YkmTmYexIAb2rOXRRkpxbxfRJ5JZXsvG4+FRkTku66qjM6oibNuYPy/Rz7EH78HgaqPLoE11ws/Ln8G+jMz7RNx+cIL+gaeIQrHohzHZ/yb1mDJZwMbYB16sEXN9Ny04ZbdS573OVbuT3tXGa8+p3Qo765T/LoYpvczJ73F8A2vzEQn8Nl6Xc5e7nzLbOprqqchoMl+qwF0zciWnAg1eHAKQtVPDx+rWXYq1ayZTTkIGcsdQFCQqzeumnbDPBaHUXWvTlWXOdHnOVXl96Qz1yzPnAyXJI7HlA=="
+ "min": "0.9.46",
+ "ass": "P0aPuRpKqjgq2+TFH8H74NwwhOQ2GAwh681wjyWFrzI5z+0vRhbU5dDz2fLre4TonNKOlhG1QuPLW3mFXF0DmdBMaIYzna3gfOCAkRJ4Ho/WB4V7Q6q82mfuBMz1kFQARZiy0qaD2KzD8rSwQ1+vSF61dJ8JbRZ6U0gDbDJ4r2hvna3OAGirN3r8Iq6nFdYuycPhk+hUJxeqwvShBiHRhGgSR+u71aER6xqQewZNwlKbBAn9U4mGiO9h5KYvOad7eUQ/JYIm1gFO7a3XytEIxJezRwSiCAAbbv4Vl9fhBFACo8JfMQ6OGuwist48NDNoN3cgrAesPQ/9lD0RgWecbw=="
 }
