@@ -1,10 +1,13 @@
 {
- "v": "0.9.50",
+ "v": "0.9.51",
  "precisa": 34,
- "bytes": 722958,
- "sha": "992448d938b434784d730ceb1677730d27c2aa1a7bc2b7bb3b4f369295abb0a1",
- "arq": "sal-e-osso-0.9.50.zip",
- "novo": [],
- "min": "0.9.50",
- "ass": "NUwHLcZQfpvqt7o1C3FcHnUwBP1R7FHkiUoVR50E0U0rBWsD9LZdYr1dxaE7SyZLnutXEK8F+HnIUkqBva8GcmVWw+J6DOSY4EjdGOHV25BGelW+3dBxx5TnI+44hZzjyCW9R5FrNyLedmGl3COdOI/6PrLosFKLf5cwdNLV4Oz/cGa3RNs8CNUASNoByHX1U0bqEm2Tjk/b9mRaI3ugWSV2bMqPKfK1u83TbmjGGFJdSKUo4P+beszd/4/AKpWkQXBR0I7vvWd3RowqkIlDY0aI373SzpKi+Ib8aE5DAOK8Nw1cFJ/f6Rzydc+qIJgNRXWbB34yUe+rgLTy+xfW6w=="
+ "bytes": 723528,
+ "sha": "08b7ade44f56563324722eb950ca86145e453e2b122ee36e4359cf12e0ade14d",
+ "arq": "sal-e-osso-0.9.51.zip",
+ "novo": [
+  "Seis títulos novos: Escolhido do Sal, Relicário, Mão de Ouro, Irmãos de Fenda, Mascate e Azarado",
+  "A Pedra-Guia agora mostra 10 fendas para escolher, em vez de 4"
+ ],
+ "min": "0.9.51",
+ "ass": "YMlTCtINCwmVcnqi9lXglekgdLcs2VlkjwGDMfMtDIUjGMumG5zjaA6AW9msoWkIflInVVeP8/vRDWJr5mgERvxGvSBmyfvUbXbZPVgCaRnMbbrFRvQuTSER8ghWkudlVH8XzeeLuP1O/ahWesLeui7bc9urHNxZLqGPzN9gXewBJjmFE40TK73SNoBGaJ1uVUjqJ8yeK6vR9MxrDuCKvIurq3BajqPYgrjP3ye8EokzkOM4POS7BBcI7i1DRh1lSAMGZr3S7yUNojgRdBwW0iPBQOOzy0o6TlORr2zYHfEl9Z/hXa97R3y9YLo3DogcCL/fu3qff0HH8Ngwdp5hAQ=="
 }
