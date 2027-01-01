@@ -1,13 +1,15 @@
 {
- "v": "0.9.46",
+ "v": "0.9.47",
  "precisa": 34,
- "bytes": 705563,
- "sha": "090021ad8b54c51a0a8ae10dbe91d1660e5a19141a225702bedb451aedeb194c",
- "arq": "sal-e-osso-0.9.46.zip",
+ "bytes": 709382,
+ "sha": "378087189f808de4c7599b8a6f0f1a1e695139ea51600b6252290bc9b780af3e",
+ "arq": "sal-e-osso-0.9.47.zip",
  "novo": [
-  "Arco Voltaico ajustado: 25% menos dano e cada salto perde 20%",
-  "Fio de Luz ajustado: 33% menos dano"
+  "12 títulos novos, embaixo do Nick. Escolha em Bolsa, na aba Títulos",
+  "2 resets grátis de gemas para cada personagem",
+  "O Primeiro Faroleiro, boss da fenda 50, está mais forte",
+  "Depois da fenda 50, cai metade dos itens"
  ],
- "min": "0.9.46",
- "ass": "P0aPuRpKqjgq2+TFH8H74NwwhOQ2GAwh681wjyWFrzI5z+0vRhbU5dDz2fLre4TonNKOlhG1QuPLW3mFXF0DmdBMaIYzna3gfOCAkRJ4Ho/WB4V7Q6q82mfuBMz1kFQARZiy0qaD2KzD8rSwQ1+vSF61dJ8JbRZ6U0gDbDJ4r2hvna3OAGirN3r8Iq6nFdYuycPhk+hUJxeqwvShBiHRhGgSR+u71aER6xqQewZNwlKbBAn9U4mGiO9h5KYvOad7eUQ/JYIm1gFO7a3XytEIxJezRwSiCAAbbv4Vl9fhBFACo8JfMQ6OGuwist48NDNoN3cgrAesPQ/9lD0RgWecbw=="
+ "min": "0.9.47",
+ "ass": "JpGSLtbKuav7GzXFfH/6oRZ6xGLcP92u05gJpCJM47MHoF5X8OV7JUIb2QvAzZmRCGlEFTIznNU2TbHVKLW34QP3lFAoevbhKxh6wia5bvgqpGrv7ODpQYT6CSMQw3ApqkCRigf1Hj1JeaRBhUCyomStewJ4l4byg655uKKgmdw2XQXfRTQggseOOsZKlDKMX5+Pt0z+07w97Ozb8SWUXBXnTiwsSPtCpZmHAFq/H+SJwzeYkK6OglsZ+dI902q2H2rVvrM0M5BUX2KRE2DRvbDq4S7rdrCopxJIiMuYFRu8OosTQcoS1q/jHXvA9db6D+q9hIgJeX2NiWCeG20sHQ=="
 }
