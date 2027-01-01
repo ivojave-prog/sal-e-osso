@@ -1,14 +1,13 @@
 {
- "v": "0.9.44",
+ "v": "0.9.45",
  "precisa": 34,
- "bytes": 705434,
- "sha": "216cba070defd6414b53eedee8fe752399a258e5953afe933a45ff7757f0c07b",
- "arq": "sal-e-osso-0.9.44.zip",
+ "bytes": 705556,
+ "sha": "e366d8cf7869a74adcda7b0647886fc2025bbfb8c6529affe0c423890e8e4175",
+ "arq": "sal-e-osso-0.9.45.zip",
  "novo": [
-  "Skins completas de Ano Novo: Oni, Kitsune e Onmyoji",
-  "Elas mudam o corpo, a capa e a arma, e todos veem na cidade e na dupla",
-  "São prêmio de quem apoia o jogo: veja na aba Apoiar"
+  "Corrigido: o Ouriço de Gelo podia congelar o jogo quando rolava encostado na parede",
+  "Gema Faro ajustada: curva mais leve e 25% menos dano"
  ],
- "min": "0.9.44",
- "ass": "aoCKvX+44c55tI+T+R7zoEgszwhG4OHsk7T4XamStK5HgFcl65N0S97h7blwpFKDHgY+EGYbQPSm/0OUcvfCKSHC/ej4cggPov/9fvhr+u1qd5+fRM3p6DyDIkfKIGsx11Qb43RJ788A3jJ/i8rWRH7a6dLtQ04tA/BzSEOvRJ9MHg+Udw9FR3NJnz1EDyQQCEhqLSK9uDNKHWwWM4wabV/ZcudqlwPzYxc4ScewL/x48mkfRH0s5GTMoSMMqxRSIFio6VGrxNfIjKdlrg8/oqBcQc8R7ohTSXjvxIfsQ54hrm0TL1DAxaE0dftuXrblWrS3BMkwZMrAEc0MtktFfw=="
+ "min": "0.9.45",
+ "ass": "lTA9cBB1ar/v0WE4kYlaVfSamG8Fa4+Gpi9eRoZB5kWRRlHJZgvt5YkmTmYexIAb2rOXRRkpxbxfRJ5JZXsvG4+FRkTku66qjM6oibNuYPy/Rz7EH78HgaqPLoE11ws/Ln8G+jMz7RNx+cIL+gaeIQrHohzHZ/yb1mDJZwMbYB16sEXN9Ny04ZbdS573OVbuT3tXGa8+p3Qo765T/LoYpvczJ73F8A2vzEQn8Nl6Xc5e7nzLbOprqqchoMl+qwF0zciWnAg1eHAKQtVPDx+rWXYq1ayZTTkIGcsdQFCQqzeumnbDPBaHUXWvTlWXOdHnOVXl96Qz1yzPnAyXJI7HlA=="
 }
