@@ -1,15 +1,12 @@
 {
- "v": "0.9.47",
+ "v": "0.9.48",
  "precisa": 34,
- "bytes": 709382,
- "sha": "378087189f808de4c7599b8a6f0f1a1e695139ea51600b6252290bc9b780af3e",
- "arq": "sal-e-osso-0.9.47.zip",
+ "bytes": 709650,
+ "sha": "f314724e70767f55019f7e0c0b996889ddc3d5ee06cde3de12e37386bb56517c",
+ "arq": "sal-e-osso-0.9.48.zip",
  "novo": [
-  "12 títulos novos, embaixo do Nick. Escolha em Bolsa, na aba Títulos",
-  "2 resets grátis de gemas para cada personagem",
-  "O Primeiro Faroleiro, boss da fenda 50, está mais forte",
-  "Depois da fenda 50, cai metade dos itens"
+  "O título agora aparece numa plaquinha embaixo do Nick"
  ],
- "min": "0.9.47",
- "ass": "JpGSLtbKuav7GzXFfH/6oRZ6xGLcP92u05gJpCJM47MHoF5X8OV7JUIb2QvAzZmRCGlEFTIznNU2TbHVKLW34QP3lFAoevbhKxh6wia5bvgqpGrv7ODpQYT6CSMQw3ApqkCRigf1Hj1JeaRBhUCyomStewJ4l4byg655uKKgmdw2XQXfRTQggseOOsZKlDKMX5+Pt0z+07w97Ozb8SWUXBXnTiwsSPtCpZmHAFq/H+SJwzeYkK6OglsZ+dI902q2H2rVvrM0M5BUX2KRE2DRvbDq4S7rdrCopxJIiMuYFRu8OosTQcoS1q/jHXvA9db6D+q9hIgJeX2NiWCeG20sHQ=="
+ "min": "0.9.48",
+ "ass": "DSBOcXh89F5jvHpnK+VJYKOS2N5jnwMZSpd/QkU9HkLOrlRTnbfyeIKLLbmPcMos3xH1BnGAh1rafT49pjXnHeBCg6eTgKmZRExmOQUQa3MbbQUW9dUX1n00fP8Kro2086M0637nNmIfF3OV15TfJtTOh0yFVaKyxSeRmSF3egDLaYYf6NMOUzfCr+9h81DORcXIZqd5kiQqUUK7KFjlfkEiQgMmcumXjRnN6Jh6jEEMN33V3V5YF7Z3FWN8X8ESOLTkB9QJQ7TtYJk3pgrBJg8yorq/ggtSDdQbzoLk6l4db06CSDEKYbfzp+P49FzywVu10MsEkJGrNwdE28PL3g=="
 }
