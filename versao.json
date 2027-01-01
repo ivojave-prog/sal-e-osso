@@ -1,14 +1,14 @@
 {
- "v": "0.9.42",
+ "v": "0.9.43",
  "precisa": 34,
- "bytes": 664612,
- "sha": "6bacd006efdaf57a73edba16aed85facf131f550c148949992243a02c57a0b6f",
- "arq": "sal-e-osso-0.9.42.zip",
+ "bytes": 666707,
+ "sha": "33d2d7b0a7d9b30f3361c147a0048c8db9908d5f3e39b77c713930805e2d247f",
+ "arq": "sal-e-osso-0.9.43.zip",
  "novo": [
-  "Na dupla, quem está mais de 3 fendas à frente luta com a força ajustada para a fenda do parceiro",
-  "Peça forte demais para a sua fenda fica com cadeado e libera quando você chegar lá",
-  "O que você achou jogando continua valendo normal"
+  "Cada orbe agora explica o que faz, com exemplo de antes e depois",
+  "Ao usar uma orbe, o jogo mostra o bônus que entrou",
+  "O Selo Negro mostra as chances de melhorar e de piorar"
  ],
- "min": "0.9.42",
- "ass": "C8ubIcsl3lCgG6s9ZiKy5OuQKIpPXjGmS+CGCBGtx8+fPP1zGXdsAogqtu/GPxIrFN4oQWGQSVEFR3kgnb/+66kATOU/scUBXk+piIJpjgq3MneEbRhaklFL0qfuIblRKfCXTUh6sEY09VlDwGixzUTcGW0M/QIXFvyUP6PArVEL90+srScDnypkAvfX+Eup4SBk4RcHxfjmD5K3sntljoNE0m0oyGmp+N6a3P9lBc2gq0bGx2zlcYf2bY2CBBVcMCD593gzQIGX0i4aI1LN3ITAa4Z2QiEM0NoG3zt/jcwGrdDE06bQ23WwJ2m/DIKCzvl0JPvSmLH1SayN2gI5zQ=="
+ "min": "0.9.43",
+ "ass": "JleF3/eZG/Dxit1eMhOgRgtT49amH+OYs9zr1uY6XG7ifShuKicZqbOSjgtZKdxffrBjmFcVGwlvCsm6djVFg2GjWCM3Hw5vo+4M4fMpx6TvW3IvuFWxLEq65frx8j3t1yhHS4JCjE7br0kEc3iltMGMJsoqaJPsrtvT1NqwjrxoqdruKbKq1hAHGgyXXmdfX7MI/QT3mpe7vQ0kmWhvCmu+SKspvF69gw2at+PDMWURkUBcEoe3arYR5sFgnoXboboRUrSB7MTLoLzYUB+nfT1CfaEyj3/BSTLN4d7Khb59vdsV9u3FmkQZM8HbBDmwRSxOT0mt4Sr+llPBQrlwrw=="
 }
