@@ -1,15 +1,14 @@
 {
- "v": "0.9.52",
+ "v": "0.9.53",
  "precisa": 34,
- "bytes": 740434,
- "sha": "654d18fde60faaa5c44ba5ad00e2d989d3f0e63828f3b06e957726eca91ff019",
- "arq": "sal-e-osso-0.9.52.zip",
+ "bytes": 754735,
+ "sha": "628248a4e444d0fabd3b8a7b1a105ccbac8922866ec76f94e6c074014b1490a5",
+ "arq": "sal-e-osso-0.9.53.zip",
  "novo": [
-  "Fendas refeitas: quatro formatos de mapa, com mais voltas e sem atalho até o guardião",
-  "Quatro cenários novos: Salina Branca, Navio Encalhado, Fornalha e Gelo Fundo",
-  "Altar novo: a cor do cristal mostra a bênção, que agora dura 60 segundos. Chegou a Sabedoria, com +30% de XP",
-  "Nas fendas, o minimapa não mostra mais onde está o guardião"
+  "Seis monstros refeitos, com visual e golpes novos: Laçador, Flagelado, Acendedor, Escudeiro, Traça e Aranha",
+  "Eles ficaram mais perigosos: olhe o aviso no chão e saia de perto",
+  "O Escudeiro arremessa o escudo e, enquanto ele não volta, não bloqueia"
  ],
- "min": "0.9.52",
- "ass": "r52/Qic9vOTHTdANz/bNWUeCFXTI/UjdrWGHm9u466mVuUvZsh4pMOWfVIoK02UAFk1gN5zQakqP/ZovJHGZ6d0Ezp370HgGPrsjwaqz8EFfb0eRtWMXoyjRBjcWaZ9dTl3UjoF5K8dFfm0Q/YF4smFiJ/t9zp/M+DnOh0L5fXGQeubdZddrrr80Y4Z75CLrDWsbKnnwLDoLCZog7vRJymshAManI1bKvS00W9YMyPSAtkn6gKp2wjxBEocx71xs9h4k6GKsfPgIVStQchWT5qdFaSht3sDYH3AneGXR4juLjAoTMyMSL52tjfuNcdyOQdYQcYjElInH9xkQ160npw=="
+ "min": "0.9.53",
+ "ass": "q0biJfGgssYwlNPIhqaMNlVg3ph8tvT5qnUJKfyiDT90NKal/kNHyw8WCOtKYbrJE2lHw3Vedrb1moP0KQLwUeRxL2/BtZwaad13BTqyJ/VMyne1f/UKHuAZlSb62aa+8E8Bi0iqh8R5b6mvd0zxF8A7j51mSKlPGJ/YhebasU2tV2+TjBCKF7UBLB5CoM6rgf6uLSeWp+xjOvlfFFJAP+wcWhj4li/3ryarffrcf/plw3wcXIsL3YVJ11bpu3SAlf7v9wspMG04eXcTiqkG/C5KcF5xUS4lD8t6pgou5A/+m+Z6DMMYwXf4b9VcdmsqZmxsaiooctv+1PqdRyd9/g=="
 }
