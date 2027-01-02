@@ -1,14 +1,10 @@
 {
- "v": "0.9.53",
+ "v": "0.9.54",
  "precisa": 34,
- "bytes": 754735,
- "sha": "628248a4e444d0fabd3b8a7b1a105ccbac8922866ec76f94e6c074014b1490a5",
- "arq": "sal-e-osso-0.9.53.zip",
- "novo": [
-  "Seis monstros refeitos, com visual e golpes novos: Laçador, Flagelado, Acendedor, Escudeiro, Traça e Aranha",
-  "Eles ficaram mais perigosos: olhe o aviso no chão e saia de perto",
-  "O Escudeiro arremessa o escudo e, enquanto ele não volta, não bloqueia"
- ],
- "min": "0.9.53",
- "ass": "q0biJfGgssYwlNPIhqaMNlVg3ph8tvT5qnUJKfyiDT90NKal/kNHyw8WCOtKYbrJE2lHw3Vedrb1moP0KQLwUeRxL2/BtZwaad13BTqyJ/VMyne1f/UKHuAZlSb62aa+8E8Bi0iqh8R5b6mvd0zxF8A7j51mSKlPGJ/YhebasU2tV2+TjBCKF7UBLB5CoM6rgf6uLSeWp+xjOvlfFFJAP+wcWhj4li/3ryarffrcf/plw3wcXIsL3YVJ11bpu3SAlf7v9wspMG04eXcTiqkG/C5KcF5xUS4lD8t6pgou5A/+m+Z6DMMYwXf4b9VcdmsqZmxsaiooctv+1PqdRyd9/g=="
+ "bytes": 756454,
+ "sha": "b2f2feb932571b618c8b0945c791ea2b411ad7b15cf2eddfb021e22dbfb773ef",
+ "arq": "sal-e-osso-0.9.54.zip",
+ "novo": [],
+ "min": "0.9.54",
+ "ass": "bMTXw1FQlWdo/KPKkq4UEzSZapP2bcLlfVs4K39zsOOMtnK9KrHVsWH+DtGAY0lhrdUubgFF8Lizo8XuC0aWtxHgYL9M4jiLFkq2gci6acVFaGHUw6iScibY3fVn2KRB9Tz5YwvooJS81MInHOJqx8A1SKivklA2ktAH/z1YFQ450P63YKBtJ/qDVlPYFKh6g6ei/55XiFsAnULAohsBuaZLPmLqZo3B7XXwS3yKZWv5s+3cq4W4DCe790a35AEUfjobbor47FFknIOcatdZ0j0JpakYPpQB4JJSJwis/UU8xITcvAhll9dAMBUXD8g1uKgZthDANxus+A4T8B0Wmg=="
 }
