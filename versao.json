@@ -1,13 +1,15 @@
 {
- "v": "0.9.51",
+ "v": "0.9.52",
  "precisa": 34,
- "bytes": 723528,
- "sha": "08b7ade44f56563324722eb950ca86145e453e2b122ee36e4359cf12e0ade14d",
- "arq": "sal-e-osso-0.9.51.zip",
+ "bytes": 740434,
+ "sha": "654d18fde60faaa5c44ba5ad00e2d989d3f0e63828f3b06e957726eca91ff019",
+ "arq": "sal-e-osso-0.9.52.zip",
  "novo": [
-  "Seis títulos novos: Escolhido do Sal, Relicário, Mão de Ouro, Irmãos de Fenda, Mascate e Azarado",
-  "A Pedra-Guia agora mostra 10 fendas para escolher, em vez de 4"
+  "Fendas refeitas: quatro formatos de mapa, com mais voltas e sem atalho até o guardião",
+  "Quatro cenários novos: Salina Branca, Navio Encalhado, Fornalha e Gelo Fundo",
+  "Altar novo: a cor do cristal mostra a bênção, que agora dura 60 segundos. Chegou a Sabedoria, com +30% de XP",
+  "Nas fendas, o minimapa não mostra mais onde está o guardião"
  ],
- "min": "0.9.51",
- "ass": "YMlTCtINCwmVcnqi9lXglekgdLcs2VlkjwGDMfMtDIUjGMumG5zjaA6AW9msoWkIflInVVeP8/vRDWJr5mgERvxGvSBmyfvUbXbZPVgCaRnMbbrFRvQuTSER8ghWkudlVH8XzeeLuP1O/ahWesLeui7bc9urHNxZLqGPzN9gXewBJjmFE40TK73SNoBGaJ1uVUjqJ8yeK6vR9MxrDuCKvIurq3BajqPYgrjP3ye8EokzkOM4POS7BBcI7i1DRh1lSAMGZr3S7yUNojgRdBwW0iPBQOOzy0o6TlORr2zYHfEl9Z/hXa97R3y9YLo3DogcCL/fu3qff0HH8Ngwdp5hAQ=="
+ "min": "0.9.52",
+ "ass": "r52/Qic9vOTHTdANz/bNWUeCFXTI/UjdrWGHm9u466mVuUvZsh4pMOWfVIoK02UAFk1gN5zQakqP/ZovJHGZ6d0Ezp370HgGPrsjwaqz8EFfb0eRtWMXoyjRBjcWaZ9dTl3UjoF5K8dFfm0Q/YF4smFiJ/t9zp/M+DnOh0L5fXGQeubdZddrrr80Y4Z75CLrDWsbKnnwLDoLCZog7vRJymshAManI1bKvS00W9YMyPSAtkn6gKp2wjxBEocx71xs9h4k6GKsfPgIVStQchWT5qdFaSht3sDYH3AneGXR4juLjAoTMyMSL52tjfuNcdyOQdYQcYjElInH9xkQ160npw=="
 }
